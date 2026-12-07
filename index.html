@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia Prático das Combinações de Arquétipos — Vida Arquetípica | Érika Silva</title>
+<meta name="description" content="Aprenda a identificar sua energia pessoal, equilibrar os quatro elementos e montar combinações estratégicas de arquétipos por objetivo. Guia Prático das Combinações de Arquétipos — Vida Arquetípica, Érika Silva.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M26 18A11 11 0 1 1 14 6a9 9 0 0 0 12 12z' fill='%23d9b26a'/%3E%3Cpath d='M16 8l1.6 4.4L22 14l-4.4 1.6L16 20l-1.6-4.4L10 14l4.4-1.6z' fill='%23f0d9a8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-0:#150a25; --bg-1:#1d0d34; --bg-2:#271246;
+  --gold:#d9b26a; --gold-light:#f0d9a8; --gold-deep:#b8893f;
+  --cream:#f6f0f8; --muted:#d3c2e2; --muted-soft:#b7a4cc; --paper:#f7efdd;
+  --line:rgba(217,178,106,.22); --card:rgba(255,255,255,.04);
+  --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans:"Jost","Segoe UI",Helvetica,Arial,sans-serif;
+  --radius:18px; --shadow-gold:0 18px 44px rgba(217,178,106,.20);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans); font-weight:300; color:var(--cream);
+  background-color:var(--bg-0);
+  background-image:
+    radial-gradient(1100px 620px at 78% -8%, rgba(120,66,178,.34), transparent 62%),
+    radial-gradient(900px 560px at 8% 22%, rgba(78,38,124,.30), transparent 60%),
+    radial-gradient(1000px 700px at 50% 105%, rgba(150,102,60,.14), transparent 60%),
+    linear-gradient(180deg, var(--bg-0) 0%, var(--bg-1) 42%, var(--bg-0) 100%);
+  line-height:1.65; letter-spacing:.01em; -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:rgba(217,178,106,.35);color:#fff}
+.wrap{width:min(1080px,92vw);margin:0 auto;position:relative;z-index:1}
+section{position:relative;z-index:1;padding:clamp(56px,8vw,92px) 0}
+section + section{border-top:1px solid rgba(217,178,106,.08)}
+
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.18;color:var(--cream)}
+h1{font-size:clamp(2.1rem,5vw,3.35rem)}
+h2{font-size:clamp(1.75rem,3.7vw,2.55rem)}
+h3{font-size:1.2rem;font-weight:600}
+.section-label{display:flex;align-items:center;justify-content:center;gap:14px;font-family:var(--sans);font-size:.74rem;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.section-label::before,.section-label::after{content:"";height:1px;width:46px;background:linear-gradient(90deg,transparent,var(--gold));opacity:.65}
+.section-label::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.section-head{text-align:center;max-width:720px;margin:0 auto clamp(30px,4vw,46px)}
+.section-head p{color:var(--muted);font-size:1rem;margin-top:13px}
+em{color:var(--gold-light)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-weight:600;font-size:.9rem;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;text-align:center;padding:18px 30px;border-radius:999px;border:1px solid rgba(255,236,192,.55);background:linear-gradient(135deg,#f4ddaa 0%,#d9b26a 52%,#c18f44 100%);color:#2a1440;box-shadow:0 14px 34px rgba(217,178,106,.30), inset 0 1px 0 rgba(255,255,255,.55);transition:transform .25s ease, box-shadow .25s ease;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(217,178,106,.40)}
+.btn:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+.btn svg{width:18px;height:18px}
+.btn--large{font-size:.98rem;padding:21px 36px}
+.btn-note{display:block;margin-top:13px;font-size:.82rem;color:var(--muted-soft);letter-spacing:.04em}
+
+/* Header */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(21,10,37,.84);backdrop-filter:blur(12px);border-bottom:1px solid rgba(217,178,106,.14)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:11px 0}
+.logo-frame{display:inline-flex;align-items:center;background:linear-gradient(160deg,rgba(78,38,124,.55),rgba(38,18,66,.55));border:1px solid var(--line);border-radius:14px;padding:5px 14px 5px 7px}
+.logo-frame img{height:35px;width:auto}
+.topnav{display:flex;align-items:center;gap:22px}
+.topnav a.navlink{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.topnav a.navlink:hover{color:var(--gold-light)}
+.topbar .btn{padding:11px 20px;font-size:.75rem}
+@media(max-width:820px){.topnav a.navlink{display:none}}
+
+/* Hero */
+.hero{padding:clamp(42px,6vw,72px) 0 clamp(46px,7vw,76px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,4vw,54px);align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:8px 18px;margin-bottom:22px;background:rgba(217,178,106,.06)}
+.hero h1{margin-bottom:18px}
+.hero-sub{font-size:1.04rem;color:var(--muted);max-width:560px;margin-bottom:26px}
+.hero-sub strong{color:var(--gold-light);font-weight:500}
+.hero-benefits{list-style:none;display:grid;gap:13px;margin:0 0 28px}
+.hero-benefits li{display:flex;gap:14px;align-items:flex-start;font-size:.96rem}
+.hero-benefits .ico{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(217,178,106,.12);border:1px solid var(--line);color:var(--gold-light)}
+.hero-benefits .ico svg{width:17px;height:17px}
+.hero-cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr}.hero-mockup{order:-1}.hero-cta-row{align-items:stretch}}
+
+/* Mockup 3D da capa */
+.book-scene{position:relative;perspective:1300px;display:flex;justify-content:center;padding:26px 12px 10px}
+.book-scene::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(217,178,106,.16),transparent 65%);pointer-events:none}
+.book{position:relative;z-index:1;width:min(304px,72vw);aspect-ratio:1086/1448;transform-style:preserve-3d;animation:float 6.5s ease-in-out infinite}
+.book .cover{width:100%;height:100%;object-fit:cover;border-radius:7px 12px 12px 7px;box-shadow:0 40px 70px rgba(0,0,0,.55),0 0 90px rgba(217,178,106,.18)}
+.book .spine{position:absolute;top:0;bottom:0;left:0;width:15px;border-radius:7px 0 0 7px;background:linear-gradient(90deg,#4a2370 0%,#2a1348 45%,#1a0b30 100%);transform:translateZ(-2px)}
+.book .pages{position:absolute;top:6px;bottom:6px;right:-7px;width:9px;border-radius:0 8px 8px 0;background:repeating-linear-gradient(90deg,#e9d9b8 0 2px,#c9b487 2px 3px);opacity:.85;transform:translateZ(-3px)}
+.book-shadow{width:64%;height:24px;margin:4px auto 0;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%);filter:blur(6px)}
+@keyframes float{0%,100%{transform:rotateY(-13deg) rotateX(3deg) translateY(0)}50%{transform:rotateY(-13deg) rotateX(3deg) translateY(-12px)}}
+@media(max-width:940px){@keyframes float{0%,100%{transform:rotateY(-8deg) rotateX(2deg) translateY(0)}50%{transform:rotateY(-8deg) rotateX(2deg) translateY(-10px)}}.book{transform:rotateY(-8deg) rotateX(2deg)}}
+
+/* Dor */
+.pain-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;max-width:960px;margin:0 auto}
+.pain-row{display:flex;gap:13px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.diamond{flex:0 0 auto;width:9px;height:9px;transform:rotate(45deg);background:var(--gold);margin-top:8px;box-shadow:0 0 10px rgba(217,178,106,.55)}
+.pain-row p{color:var(--muted);font-size:.94rem}
+.pain-closing{max-width:820px;margin:30px auto 0;text-align:center;background:linear-gradient(160deg,rgba(217,178,106,.12),rgba(217,178,106,.03));border:1px solid rgba(217,178,106,.38);border-radius:var(--radius);padding:26px 30px}
+.pain-closing p{font-family:var(--serif);font-size:clamp(1.13rem,2.4vw,1.42rem);line-height:1.5;color:var(--cream)}
+
+/* Conteúdo principal */
+.learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;max-width:980px;margin:0 auto}
+.learn-item{display:flex;gap:15px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;min-width:0}
+.learn-item .n{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;font-family:var(--serif);font-size:1.2rem;color:var(--gold-light);background:rgba(217,178,106,.10);border:1px solid var(--line)}
+.learn-item h3{font-size:1.04rem;color:var(--gold-light);margin-bottom:5px}
+.learn-item p{font-size:.88rem;color:var(--muted)}
+.learn-item.featured{grid-column:1/-1;background:linear-gradient(160deg,rgba(217,178,106,.12),rgba(255,255,255,.03));border-color:rgba(217,178,106,.42)}
+.obj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:15px}
+.obj-card{background:rgba(21,10,37,.55);border:1px solid var(--line);border-radius:14px;padding:15px 17px;min-width:0}
+.obj-card h4{font-family:var(--serif);font-size:1.04rem;color:var(--gold-light);margin-bottom:9px;line-height:1.3}
+.obj-card p{font-size:.84rem;color:var(--muted);margin:0;line-height:1.55}
+.learn-note{font-size:.85rem;color:var(--muted-soft);margin-top:15px}
+
+/* Galeria em carrossel das páginas reais */
+.gallery{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 6px 22px;max-width:1080px;margin:0 auto;scrollbar-width:thin;scrollbar-color:rgba(217,178,106,.35) transparent}
+.gallery::-webkit-scrollbar{height:6px}
+.gallery::-webkit-scrollbar-thumb{background:rgba(217,178,106,.32);border-radius:999px}
+.page-card{flex:0 0 min(82%,372px);scroll-snap-align:start;min-width:0;margin:0}
+.page-card .page-img{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:13px;box-shadow:0 22px 46px rgba(0,0,0,.45);transition:transform .3s ease}
+.page-card:hover .page-img{transform:translateY(-4px)}
+.page-img img{width:100%;border-radius:8px;cursor:zoom-in}
+.page-card figcaption{margin-top:12px}
+.page-tag{display:inline-block;font-size:.71rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.page-card figcaption p{font-size:.9rem;color:var(--muted)}
+.swipe-hint{text-align:center;font-size:.9rem;color:var(--gold);margin-top:14px;letter-spacing:.05em}
+.lightbox{position:fixed;inset:0;z-index:130;background:rgba(10,5,22,.93);display:grid;place-items:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox img{max-width:min(94vw,600px);max-height:86vh;border-radius:12px;box-shadow:0 30px 90px rgba(0,0,0,.65)}
+.lb-close{position:fixed;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(217,178,106,.4);background:rgba(255,255,255,.08);color:var(--gold-light);font-size:1.5rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.lb-close:hover{background:rgba(217,178,106,.18)}
+
+/* Telas de arquétipos (bônus extra) */
+.tela-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:980px;margin:0 auto}
+.tela-card{margin:0;align-self:start}
+.tela-img{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px;box-shadow:0 22px 46px rgba(0,0,0,.45)}
+.tela-img img{width:100%;border-radius:10px;cursor:zoom-in}
+.tela-card figcaption{margin-top:10px}
+.tela-card figcaption p{font-size:.86rem;color:var(--muted);margin-top:4px}
+@media(max-width:940px){.tela-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.tela-grid{grid-template-columns:1fr}}
+
+/* Bônus */
+.bonus-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,4vw,54px);align-items:center}
+.badge-bonus{display:inline-block;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#2a1440;background:linear-gradient(135deg,#f4ddaa,#d9b26a);border-radius:999px;padding:8px 18px;font-weight:600;margin-bottom:16px}
+.bonus-copy h2{margin-bottom:14px}
+.bonus-copy>p{color:var(--muted);margin-bottom:20px}
+.bonus-list{list-style:none;display:grid;gap:11px;margin-bottom:24px}
+.bonus-list li{display:flex;gap:13px;align-items:center;font-size:.96rem}
+.bonus-list .check{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(217,178,106,.14);border:1px solid var(--line);color:var(--gold-light)}
+.bonus-list .check svg{width:13px;height:13px}
+.bonus-media{text-align:center}
+.bonus-media img{width:100%;max-width:330px;display:block;margin:0 auto;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow-gold)}
+
+/* Oferta */
+.offer-card{max-width:740px;margin:0 auto;text-align:center;background:linear-gradient(165deg,rgba(58,28,96,.75),rgba(28,13,52,.85));border:1px solid rgba(217,178,106,.45);border-radius:24px;padding:clamp(30px,5vw,52px) clamp(22px,4vw,46px);box-shadow:var(--shadow-gold),inset 0 1px 0 rgba(255,255,255,.06);position:relative;overflow:hidden}
+.offer-card::before{content:"";position:absolute;inset:0;background:radial-gradient(520px 260px at 50% -10%,rgba(217,178,106,.18),transparent 70%);pointer-events:none}
+.offer-card>*{position:relative}
+.include-list{list-style:none;display:grid;gap:12px;max-width:540px;margin:22px auto 24px;text-align:left}
+.include-list li{display:flex;gap:13px;align-items:flex-start;font-size:.95rem}
+.include-list .check{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(217,178,106,.14);border:1px solid var(--line);color:var(--gold-light)}
+.include-list .check svg{width:12px;height:12px}
+.price-label{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.price{font-family:var(--serif);font-size:clamp(2.05rem,4.6vw,2.85rem);font-weight:600;color:var(--gold-light);display:block;margin:6px 0 22px}
+.offer-note{font-size:.83rem;color:var(--muted-soft);margin-top:15px}
+
+/* FAQ */
+.faq-list{max-width:800px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:18px 22px;font-family:var(--serif);font-size:1.08rem;color:var(--cream)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .plus{flex:0 0 auto;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold-light);transition:transform .3s}
+.faq-item[open] summary .plus{transform:rotate(45deg)}
+.faq-item .faq-a{padding:0 22px 18px;color:var(--muted);font-size:.93rem}
+
+/* Reveal (só esconde quando o JS adiciona .pending) */
+.reveal.pending{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.pending.in{opacity:1;transform:none}
+
+@media(max-width:940px){
+  .learn-grid,.bonus-grid{grid-template-columns:1fr}
+  .obj-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  .pain-list,.obj-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal.pending{opacity:1;transform:none;transition:none}
+  .book{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo-frame" href="#topo" aria-label="Vida Arquetípica — início">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hu1PbTQL0ot4A2xTlk0lEp73gDc" alt="Logo Vida Arquetípica — Arquétipos &amp; Oráculos">
+    </a>
+    <nav class="topnav" aria-label="Navegação principal">
+      <a class="navlink" href="#dor">Por que combinar</a>
+      <a class="navlink" href="#conteudo">Conteúdo</a>
+      <a class="navlink" href="#oferta">Oferta</a>
+      <a class="btn js-checkout" href="#oferta" data-checkout>Quero meu guia</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-eyebrow">Vida Arquetípica · Érika Silva</span>
+      <h1>Você já ativou vários arquétipos, mas ainda não conseguiu os resultados que desejava?</h1>
+      <p class="hero-sub">Talvez o problema não esteja nos arquétipos que você escolheu, mas na <strong>forma como está combinando essas energias</strong>. Identifique sua energia pessoal, equilibre os elementos e monte combinações estratégicas para os resultados que você busca.</p>
+      <ul class="hero-benefits">
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Escolha</strong> arquétipos que se complementam — e não competem entre si.</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9c0-1.2-1-2-2.2-2H16a4 4 0 0 1-4-4.8c.1-.7-.3-1.2-1-1.2z"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Equilibre</strong> excessos e desenvolva características que ainda faltam em você.</span></li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Monte</strong> combos alinhados ao que você busca: autoestima, prosperidade, foco e relacionamentos.</span></li>
+      </ul>
+      <div class="hero-cta-row">
+        <a class="btn btn--large js-checkout" href="#oferta" data-checkout>
+          Quero aprender a combinar meus arquétipos
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <span class="btn-note">E-book digital · Guia de consulta prática · Leia no celular, tablet ou computador</span>
+      </div>
+    </div>
+    <div class="hero-mockup">
+      <div class="book-scene">
+        <div class="book">
+          <span class="spine" aria-hidden="true"></span>
+          <span class="pages" aria-hidden="true"></span>
+          <img class="cover" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EQAPbiF5coIvbuxwutdlFkfGgxe" alt="Capa oficial do e-book Guia Prático das Combinações de Arquétipos — Vida Arquetípica, Érika Silva">
+        </div>
+      </div>
+      <div class="book-shadow" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOR ================= -->
+<section id="dor">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="section-label">O que você pode estar sentindo</p>
+      <h2>Você pode estar cometendo um erro na hora de combinar seus arquétipos.</h2>
+    </div>
+    <ul class="pain-list">
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Ativa vários arquétipos, mas não sabe se eles se complementam.</p></li>
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Tem dificuldade para escolher entre tantas possibilidades.</p></li>
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Sente que reforça características que já estão em excesso em você.</p></li>
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Quer autoconfiança, mas também precisa de disciplina e posicionamento.</p></li>
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Tem muitas ideias, mas encontra dificuldade para colocá-las em prática.</p></li>
+      <li class="pain-row reveal"><span class="diamond" aria-hidden="true"></span><p>Já tentou combinações, mas não sabe qual faz sentido para a sua energia.</p></li>
+    </ul>
+    <div class="pain-closing reveal">
+      <p>Você não precisa ativar dezenas de arquétipos. Precisa aprender a escolher aqueles que fazem sentido para o seu momento e para a transformação que deseja construir.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTEÚDO PRINCIPAL ================= -->
+<section id="conteudo">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="section-label">O que está dentro do guia</p>
+      <h2>Oito módulos diretos, com o essencial para montar seus próprios combos.</h2>
+      <p>Cada módulo entrega uma etapa clara: entenda o conceito, reconheça sua energia e aplique a combinação ao seu objetivo.</p>
+    </div>
+    <div class="learn-grid">
+      <article class="learn-item reveal">
+        <span class="n">1</span>
+        <div><h3>Energia dos arquétipos</h3><p>Suas crenças e interpretações, com exemplos como Mago e Cleópatra.</p></div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">2</span>
+        <div><h3>Sua energia pessoal</h3><p>Fogo, Terra, Ar e Água reconhecidos no seu mapa astral.</p></div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">3</span>
+        <div><h3>Yin e Yang</h3><p>Receptividade e ação como princípios que se complementam.</p></div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">4</span>
+        <div><h3>Montagem do seu combo</h3><p>Arquétipos principais, complementares e de equilíbrio.</p></div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">5</span>
+        <div><h3>Quatro elementos em prática</h3><p>Excessos e faltas, com exemplos de combos prontos para adaptar.</p></div>
+      </article>
+      <!-- Destaque: Módulo 6 -->
+      <article class="learn-item featured reveal">
+        <span class="n">6</span>
+        <div>
+          <h3>Combinações para diferentes objetivos — o destaque do guia</h3>
+          <p>Combos prontos por área de vida, resumidos por objetivo para você encontrar a direção certa.</p>
+          <div class="obj-grid">
+            <div class="obj-card">
+              <h4>Autoestima, atração e magnetismo</h4>
+              <p>Presença, brilho e simpatia para se destacar e atrair o olhar certo.</p>
+            </div>
+            <div class="obj-card">
+              <h4>Dinheiro rápido e movimentação financeira</h4>
+              <p>Agilidade para aproveitar oportunidades e fazer os recursos entrarem com movimento.</p>
+            </div>
+            <div class="obj-card">
+              <h4>Dinheiro duradouro e prosperidade</h4>
+              <p>Construção sólida e colheita consistente, com fôlego para o médio prazo.</p>
+            </div>
+            <div class="obj-card">
+              <h4>Harmonia nos relacionamentos</h4>
+              <p>Vínculo afetivo, parceria e acolhimento, com troca e equilíbrio a dois.</p>
+            </div>
+            <div class="obj-card">
+              <h4>Foco, disciplina e ação</h4>
+              <p>Direção clara, persistência e execução para tirar os objetivos do papel.</p>
+            </div>
+            <div class="obj-card">
+              <h4>Trabalho, clientes e fidelização</h4>
+              <p>Autoridade e confiança para atrair clientes e manter quem volta e recomenda.</p>
+            </div>
+          </div>
+          <p class="learn-note">Dentro do guia, cada combinação vem com seu sentido simbólico e a forma de adaptá-la à sua própria energia.</p>
+        </div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">7</span>
+        <div><h3>Ativação consciente</h3><p>Intenção, objetivos claros, visualização, decreto e ações no dia a dia.</p></div>
+      </article>
+      <article class="learn-item reveal">
+        <span class="n">8</span>
+        <div><h3>Dúvidas e orientações</h3><p>Quantidade ideal, equilíbrio, crenças e quando mudar de combinação.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIA DE PÁGINAS REAIS ================= -->
+<section id="paginas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="section-label">Prévia real</p>
+      <h2>Veja algumas páginas do guia.</h2>
+      <p>Toque em uma imagem para ampliar e ver os detalhes de perto.</p>
+    </div>
+    <div class="gallery">
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PSoFbKhMwopIxmxiv02l4wgMgce" alt="Página do Capítulo 2: identifique sua energia pessoal com os quatro elementos">
+        </div>
+        <figcaption><span class="page-tag">Capítulo 2 · Energia pessoal</span><p>Antes de montar a combinação, reconheça Fogo, Terra, Ar e Água na sua forma de expressão.</p></figcaption>
+      </figure>
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RMeqb37mTo5cYCx1GlUlvHYYgoc" alt="Página do elemento Fogo: ação, coragem e iniciativa">
+        </div>
+        <figcaption><span class="page-tag">Elemento Fogo</span><p>Ação, coragem e iniciativa: características, signos e a imagem simbólica do arquétipo.</p></figcaption>
+      </figure>
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IfQGb4SpzobPfSxv5yElPiYBgmh" alt="Página sobre excesso e pouco Fogo com arquétipos sugeridos">
+        </div>
+        <figcaption><span class="page-tag">Excesso e falta de elemento</span><p>Quando equilibrar Fogo e quais arquétipos simbolizam coragem e movimentação com cautela.</p></figcaption>
+      </figure>
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BbkEbJkdEowxwcxgPQvlBhJ0gNh" alt="Exemplo de distribuição energética no mapa astral com porcentagens dos elementos">
+        </div>
+        <figcaption><span class="page-tag">Seu mapa astral prático</span><p>Veja a distribuição entre Fogo, Terra, Ar e Água e identifique o que precisa de equilíbrio.</p></figcaption>
+      </figure>
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VaFEbXjDUouE1TxVxKrlHMHlgpe" alt="Página sobre Yin e Yang: receptividade e ação">
+        </div>
+        <figcaption><span class="page-tag">Yin e Yang</span><p>Receptividade e lado ativo: o segredo está em integrar os dois princípios na sua combinação.</p></figcaption>
+      </figure>
+      <figure class="page-card reveal">
+        <div class="page-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ER5qb1txxolyM2xG0CGlBU7yg0e" alt="Página com combinações sugeridas por tema e seus arquétipos">
+        </div>
+        <figcaption><span class="page-tag">Combos sugeridos</span><p>Combinações prontas por tema — parceria, acolhimento e equilíbrio emocional — com sua essência simbólica.</p></figcaption>
+      </figure>
+    </div>
+    <p class="swipe-hint reveal">Deslize para ver mais páginas →</p>
+  </div>
+</section>
+
+<!-- ================= BÔNUS ================= -->
+<section id="bonus">
+  <div class="wrap bonus-grid">
+    <div class="bonus-copy reveal">
+      <span class="badge-bonus">Bônus exclusivo</span>
+      <h2>Junto com o guia, você leva o Guia de Ativações Transformadoras.</h2>
+      <p>Mais de 21 ativações de arquétipos poderosos, pensadas para quem deseja mais presença, brilho pessoal e confiança no dia a dia.</p>
+      <ul class="bonus-list">
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Visibilidade</strong> — ser notada com intenção e alinhamento.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Brilho pessoal</strong> — uma presença que se destaca naturalmente.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Atração natural</strong> — magnetismo e simpatia nos seus contatos.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Confiança</strong> — posicionamento clareza para decidir e agir.</span></li>
+      </ul>
+      <a class="btn js-checkout" href="#oferta" data-checkout>Quero garantir o guia com bônus</a>
+    </div>
+    <div class="bonus-media reveal">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HARxbYfHBoA8RBxBvCml9zGMgvW" alt="Capa do bônus Guia de Ativações Transformadoras: +21 ativações de arquétipos poderosos — Visibilidade, Brilho Pessoal, Atração Natural e Confiança">
+      <p class="btn-note" style="text-align:center;margin-top:12px">Material bônus incluso: Guia de Ativações Transformadoras.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TELAS DE ARQUÉTIPOS (BÔNUS EXTRA) ================= -->
+<section id="telas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="section-label">Bônus extra · telas de arquétipos</p>
+      <h2>Ativações visuais para guardar no seu dia a dia.</h2>
+      <p>Três telas com energias de manifestação, prosperidade e liderança, para você salvar e revisar quando precisar.</p>
+    </div>
+    <div class="tela-grid">
+      <figure class="tela-card reveal">
+        <div class="tela-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CiYWbqRrKoGXQxxy2eCl74bqg6b" alt="Tela de manifestação e atração: eu sou mágica, eu manifesto, eu atraio">
+        </div>
+        <figcaption><span class="page-tag">Manifestação e atração</span><p>Afirmação diária de abertura para receber o que você deseja.</p></figcaption>
+      </figure>
+      <figure class="tela-card reveal">
+        <div class="tela-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/V4FfbJawFoWcq3xOOw2lNlpHgGc" alt="Tela de prosperidade e abundância com sol, moedas e lótus">
+        </div>
+        <figcaption><span class="page-tag">Prosperidade e abundância</span><p>Energia de fartura, recursos em movimento e colheita.</p></figcaption>
+      </figure>
+      <figure class="tela-card reveal">
+        <div class="tela-img">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JuPybLreSo50fdx3R1XlORK8gXb" alt="Tela do arquétipo do Imperador: liderança e autoridade">
+        </div>
+        <figcaption><span class="page-tag">Liderança e autoridade</span><p>Postura real, decisão e presença que inspirem confiança.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFERTA ================= -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="offer-card reveal">
+      <p class="section-label">Acesso completo</p>
+      <h2 style="font-size:clamp(1.65rem,3.4vw,2.3rem)">Tenha acesso ao guia completo e comece a construir suas combinações com mais consciência.</h2>
+      <ul class="include-list">
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Guia Prático das Combinações de Arquétipos</strong> — 8 módulos com combos por objetivo.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span><strong style="color:var(--gold-light);font-weight:500">Bônus:</strong> Guia de Ativações Transformadoras (+21 ativações).</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span>Análise prática dos quatro elementos e de Yin e Yang.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span>Exemplos reais de combos prontos e método de ativação consciente.</span></li>
+        <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4 4 10-10"/></svg></span><span>Leitura pelo celular, tablet ou computador, quando quiser consultar.</span></li>
+      </ul>
+      <p class="price-label">Investimento</p>
+      <span class="price" id="priceValue">R$ 37,90</span>
+      <a class="btn btn--large js-checkout" href="#" data-checkout>
+        Quero meu guia agora
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <p class="offer-note">Ao clicar, você será direcionada para a página segura de pagamento na Kiwify. O material é digital e liberado após a confirmação da compra.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="section-label">Perguntas frequentes</p>
+      <h2>O que você precisa saber antes de começar.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>Preciso já conhecer os arquétipos?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">Não. O guia começa pelas características de cada arquétipo e avança até a montagem das combinações, mesmo para quem está começando agora.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Preciso saber astrologia?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">Não. A análise dos quatro elementos — Fogo, Terra, Ar e Água — é explicada de forma simples e prática, sem exigir conhecimento técnico de mapa astral.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Como identifico meus elementos?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">No Módulo 2 você aprende a observar os elementos predominantes no seu mapa astral e na sua forma de energia, com orientações passo a passo para reconhecer excessos e faltas.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Posso combinar mais de três arquétipos?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">É possível, mas com critério: o guia diferencia arquétipos principais, complementares e de equilíbrio. O foco é uma combinação coerente, não uma quantidade grande de ativações.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Posso usar o guia para diferentes objetivos?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">Sim. Há seções dedicadas a autoestima e magnetismo, prosperidade, relacionamentos, foco e atração de clientes. Você consulta a combinação alinhada ao objetivo do seu momento.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Como recebo o e-book?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">O material é digital: após a confirmação do pagamento na Kiwify, você recebe o acesso para leitura e download, no celular, tablet ou computador.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Posso consultar o material novamente?<span class="plus"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="faq-a">Sim. Por ser um guia de consulta, você revisa os módulos e os exemplos de combos sempre que trocar de objetivo, ajustar uma combinação ou reavaliar seus elementos.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="padding:50px 0 36px;border-top:1px solid rgba(217,178,106,.14);margin-top:16px">
+  <div class="wrap" style="text-align:center">
+    <span class="logo-frame" style="margin-bottom:14px"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hu1PbTQL0ot4A2xTlk0lEp73gDc" alt="Logo Vida Arquetípica"></span>
+    <p style="font-family:var(--serif);font-size:1.22rem;color:var(--gold-light);letter-spacing:.06em">Vida Arquetípica</p>
+    <p style="font-size:.8rem;color:var(--muted-soft);letter-spacing:.18em;text-transform:uppercase;margin-top:6px">Arquétipos &amp; Oráculos · Érika Silva</p>
+    <p style="font-size:.76rem;color:var(--muted-soft);margin-top:16px">Material educativo digital. As combinações sugeridas são orientações simbólicas para estudo e autoconhecimento.</p>
+  </div>
+</footer>
+
+<!-- Lightbox das páginas do guia -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizar página ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <img id="lbImg" alt="">
+</div>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO DE PUBLICAÇÃO
+   1) CHECKOUT_URL: cole o link da página de checkout na Kiwify
+      (todos os botões da página usam este endereço).
+   2) PRECO_TXT: informe o preço exibido na seção de oferta.
+   ============================================================ */
+const CHECKOUT_URL = "https://pay.kiwify.com.br/BfHuOz2";
+const PRECO_TXT = "R$ 37,90";
+
+document.querySelectorAll("[data-checkout]").forEach(function(btn){
+  if(CHECKOUT_URL && CHECKOUT_URL !== "#"){ btn.setAttribute("href", CHECKOUT_URL); }
+});
+var priceEl = document.getElementById("priceValue");
+if(priceEl){ priceEl.textContent = PRECO_TXT; }
+
+/* Ampliar páginas e telas ao toque/clique */
+var lb = document.getElementById("lightbox");
+var lbImg = document.getElementById("lbImg");
+var lbClose = document.getElementById("lbClose");
+function openLb(src, alt){ lbImg.src = src; lbImg.alt = alt || ""; lb.classList.add("open"); document.body.style.overflow = "hidden"; }
+function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; }
+document.querySelectorAll(".page-img img, .tela-img img").forEach(function(im){
+  im.addEventListener("click", function(){ openLb(im.src, im.alt); });
+});
+lbClose.addEventListener("click", closeLb);
+lb.addEventListener("click", function(e){ if(e.target === lb){ closeLb(); } });
+document.addEventListener("keydown", function(e){ if(e.key === "Escape"){ closeLb(); } });
+
+document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("pending"); });
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+setTimeout(function(){ document.querySelectorAll(".reveal.pending:not(.in)").forEach(function(el){ el.classList.add("in"); }); },1800);
+</script>
+</body>
+</html>
